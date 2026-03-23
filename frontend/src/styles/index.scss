@@ -1,0 +1,171 @@
+// 全局样式 - 专业配色方案（蓝绿色系）
+:root {
+  --primary-color: #1890ff;
+  --primary-light: #40a9ff;
+  --primary-dark: #096dd9;
+  --success-color: #52c41a;
+  --warning-color: #faad14;
+  --danger-color: #f5222d;
+  --text-primary: #262626;
+  --text-secondary: #595959;
+  --text-muted: #8c8c8c;
+  --border-color: #d9d9d9;
+  --bg-color: #f5f7fa;
+  --bg-light: #ffffff;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+// 重置Element Plus主题色
+.el-button--primary {
+  --el-button-bg-color: #1890ff;
+  --el-button-border-color: #1890ff;
+  --el-button-hover-bg-color: #40a9ff;
+  --el-button-hover-border-color: #40a9ff;
+  --el-button-active-bg-color: #096dd9;
+  --el-button-active-border-color: #096dd9;
+}
+
+.el-link--primary {
+  --el-link-text-color: #1890ff;
+  --el-link-hover-text-color: #40a9ff;
+}
+
+// 全局样式
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: var(--bg-color);
+}
+
+// 卡片样式
+.card {
+  background: var(--bg-light);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  padding: 20px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  
+  .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+}
+
+// 统计卡片
+.stat-card {
+  background: var(--bg-light);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  
+  .stat-label {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  
+  .stat-value {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text-primary);
+    
+    &.income {
+      color: var(--success-color);
+    }
+    
+    &.expense {
+      color: var(--danger-color);
+    }
+  }
+  
+  .stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    &.blue {
+      background: rgba(24, 144, 255, 0.1);
+      color: #1890ff;
+    }
+    
+    &.green {
+      background: rgba(82, 196, 26, 0.1);
+      color: #52c41a;
+    }
+    
+    &.red {
+      background: rgba(245, 34, 45, 0.1);
+      color: #f5222d;
+    }
+  }
+}
+
+// 页面容器
+.page-container {
+  padding: 20px;
+  min-height: calc(100vh - 60px);
+}
+
+// 表格样式
+.el-table {
+  .el-table__header {
+    th {
+      background-color: #fafafa !important;
+    }
+  }
+}
+
+// 表单样式
+.form-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px;
+  background: var(--bg-light);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+// 进度条颜色
+.el-progress {
+  .el-progress-bar__inner {
+    &.warning {
+      background-color: var(--warning-color);
+    }
+    
+    &.danger {
+      background-color: var(--danger-color);
+    }
+  }
+}
+
+// 响应式
+@media (max-width: 768px) {
+  .page-container {
+    padding: 12px;
+  }
+  
+  .stat-card {
+    padding: 16px;
+    
+    .stat-value {
+      font-size: 24px;
+    }
+  }
+}
